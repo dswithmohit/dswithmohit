@@ -17,7 +17,7 @@ Building end-to-end systems in data science and machine learning .
 <td width="50%">
 
 **[SAR Flood Detection System](https://github.com/dswithmohit/SAR-Flood-Detection)**  
-Geospatial Random Forest classifier on Sentinel-1 SAR data (91% F1). Full preprocessing pipeline + Streamlit deployment.
+Sentinel-1 flood-mapping pipeline (GEE → change-detection labels → Random Forest → Streamlit) for the 2024 Sylhet monsoon; evaluation documents circular labels and partial scene coverage.
 
 </td>
 <td width="50%">
